@@ -3,9 +3,9 @@ module github.com/James-HoneyBadger/honey-ledger/admin
 go 1.26.0
 
 require (
-	fyne.io/fyne/v2 v2.8.2
-	github.com/mattn/go-sqlite3 v1.14.52
-	gopkg.in/ini.v1 v1.67.3
+	fyne.io/fyne/v2 v2.8.3
+	github.com/mattn/go-sqlite3 v1.14.53
+	gopkg.in/ini.v1 v1.68.0
 )
 
 require (
