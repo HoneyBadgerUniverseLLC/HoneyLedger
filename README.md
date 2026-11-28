@@ -1,3 +1,5 @@
+<p align="center"><img src="hb-classic-banner.svg" alt="Honey Ledger — Personal finance under your control; Honey Badger Universe" width="960"></p>
+
 # Honey Ledger
 
 ## Open your Microsoft Money file on any computer
