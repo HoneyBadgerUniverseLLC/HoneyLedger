@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe
+// SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe LLC
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 // Fails when a source file is missing the project's two-line SPDX header.
@@ -25,7 +25,7 @@ const COMMENT_STYLES = {
     '.vue': ['<!-- ', ' -->'],
 };
 
-const COPYRIGHT = 'SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe';
+const COPYRIGHT = 'SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe LLC';
 const IDENTIFIER = 'SPDX-License-Identifier: GPL-3.0-or-later';
 
 function* walk(dir) {

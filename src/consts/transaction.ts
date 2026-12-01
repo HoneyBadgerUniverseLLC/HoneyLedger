@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe
+// SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe LLC
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 export const TRANSACTION_MIN_AMOUNT: number = -99999999999; // -999999999.99

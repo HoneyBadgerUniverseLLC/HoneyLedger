@@ -1,5 +1,5 @@
 #!/usr/bin/env pwsh
-# SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe
+# SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe LLC
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 # Honey Ledger API Tools

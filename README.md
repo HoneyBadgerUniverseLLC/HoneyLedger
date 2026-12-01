@@ -1,4 +1,4 @@
-<p align="center"><img src="hb-classic-banner.svg" alt="Honey Ledger — Personal finance under your control; Honey Badger Universe" width="960"></p>
+<p align="center"><img src="hb-classic-banner.svg" alt="Honey Ledger — Personal finance under your control; Honey Badger Universe LLC" width="960"></p>
 
 # Honey Ledger
 
@@ -218,7 +218,7 @@ go run .
 
 ## License
 
-[GNU General Public License v3.0 or later](LICENSE) — Copyright (c) 2020-2026 Honey Badger Universe
+[GNU General Public License v3.0 or later](LICENSE) — Copyright (c) 2020-2026 Honey Badger Universe LLC
 
 Honey Ledger is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 

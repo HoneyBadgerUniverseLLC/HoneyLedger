@@ -131,7 +131,7 @@ Every source file starts with the two-line SPDX header, below the shebang when
 the file has one and above any build tags in Go files:
 
 ```go
-// SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe
+// SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe LLC
 // SPDX-License-Identifier: GPL-3.0-or-later
 ```
 
