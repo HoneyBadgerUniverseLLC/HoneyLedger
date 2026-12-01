@@ -2,6 +2,8 @@
 
 # Honey Ledger
 
+*Honey Badger Universe LLC*
+
 ## Open your Microsoft Money file on any computer
 
 **No Windows. No copy of Money. No converter. No upload.** Honey Ledger reads the `.mny` database directly — including ledgers written decades ago.
