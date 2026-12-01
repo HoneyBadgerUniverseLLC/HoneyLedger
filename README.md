@@ -6,7 +6,7 @@
 
 **No Windows. No copy of Money. No converter. No upload.** Honey Ledger reads the `.mny` database directly — including ledgers written decades ago.
 
-[![CI](https://github.com/James-HoneyBadger/honey-ledger/actions/workflows/ci.yml/badge.svg)](https://github.com/James-HoneyBadger/honey-ledger/actions/workflows/ci.yml)
+[![CI](https://github.com/James-HoneyBadger/HoneyLedger/actions/workflows/ci.yml/badge.svg)](https://github.com/James-HoneyBadger/HoneyLedger/actions/workflows/ci.yml)
 **Free software** (GPL-3.0-or-later) · **Windows**, **macOS**, **Linux** · **19 languages** · **159 currencies**
 
 A local-first personal finance desktop app that reads the file formats your bank and your old software give you, reports on them properly, and never phones home.
