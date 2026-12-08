@@ -93,6 +93,6 @@
     }
   },
   "overrides": {
-    "minimatch": "^11.0.9"
+    "minimatch": "^11.0.11"
   }
 }
