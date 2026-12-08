@@ -5,6 +5,9 @@ import pluginVue from 'eslint-plugin-vue';
 import vueTsEslintConfig from '@vue/eslint-config-typescript';
 
 export default [
+    // SunRise is a separate React/Wails frontend with its own TypeScript
+    // build and test job. Do not apply HoneyLedger's Vue lint rules to it.
+    { ignores: ['apps/sunrise/**'] },
     ...pluginVue.configs['flat/essential'],
     ...vueTsEslintConfig(),
     {

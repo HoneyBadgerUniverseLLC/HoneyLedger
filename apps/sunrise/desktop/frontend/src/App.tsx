@@ -1,5 +1,7 @@
+// SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe LLC
+// SPDX-License-Identifier: GPL-3.0-or-later
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import { EventsOn } from '../wailsjs/runtime/runtime'
+import { EventsOn, OnFileDrop, OnFileDropOff } from '../wailsjs/runtime/runtime'
 import {
   OpenFileDialog,
   OpenPath,
@@ -105,15 +107,13 @@ export default function App() {
     if (path) await open(path)
   }, [open])
 
-  const onDrop = useCallback(
-    (event: React.DragEvent) => {
-      event.preventDefault()
-      const file = event.dataTransfer.files[0] as (File & { path?: string }) | undefined
-      const path = file?.path
+  useEffect(() => {
+    OnFileDrop((_x, _y, paths) => {
+      const path = paths.find((item) => /\.(mny|mbf)$/i.test(item))
       if (path) void open(path)
-    },
-    [open],
-  )
+    }, false)
+    return () => OnFileDropOff()
+  }, [open])
 
   const exportTo = useCallback(async () => {
     if (!view) return
@@ -212,7 +212,7 @@ export default function App() {
     view === null || (view.diagnostics.CorruptRows === 0 && view.diagnostics.UnresolvedRows === 0 && view.diagnostics.CorruptDefinitions === 0 && view.diagnostics.UnknownCatalogEntries === 0)
 
   return (
-    <div className="app" onDragOver={(e) => e.preventDefault()} onDrop={onDrop}>
+    <div className="app">
       <aside className="sidebar">
         <div className="brand">
           <span className="brand-mark">☀</span>
@@ -269,7 +269,7 @@ export default function App() {
 
       <main className="content">
         {!view && (
-          <section className="hero" onDragOver={(e) => e.preventDefault()}>
+          <section className="hero">
             <div className="hero-card">
               <h1>Open a Microsoft Money file</h1>
               <p className="muted">

@@ -16,6 +16,7 @@ const SKIP_DIRS = new Set(['.git', 'node_modules', 'dist', 'build', 'release', '
 const COMMENT_STYLES = {
     '.go': ['// ', ''],
     '.ts': ['// ', ''],
+    '.tsx': ['// ', ''],
     '.js': ['// ', ''],
     '.mjs': ['// ', ''],
     '.cjs': ['// ', ''],
@@ -44,6 +45,11 @@ const failures = [];
 let checked = 0;
 
 for (const path of walk(root)) {
+    // Wails generates these bindings and ships its own runtime notice.
+    // They are not Honey Badger-authored source.
+    if (relative(root, path).split(/[\\/]/).join('/').startsWith('apps/sunrise/desktop/frontend/wailsjs/')) {
+        continue;
+    }
     const style = COMMENT_STYLES[extname(path)];
 
     if (style === undefined) {
