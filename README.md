@@ -225,3 +225,7 @@ Honey Ledger is free software: you can redistribute it and/or modify it under th
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the [GNU General Public License](LICENSE) for more details.
 
 Part of the [Honey Badger Universe workshop](https://github.com/James-HoneyBadger/James-HoneyBadger#philosophy--open-source-commitment). Built for curiosity; shared for anyone interested.
+
+## HB SunRise — standalone Microsoft Money recovery
+
+[HB SunRise](apps/sunrise/README.md) is the independent, offline recovery and export application within the HoneyLedger family. It retains its own Go module, Wails desktop interface, CLI, GPL-3.0-or-later license and source history. See [the consolidation notes](docs/SUNRISE_CONSOLIDATION.md) for build and release boundaries.

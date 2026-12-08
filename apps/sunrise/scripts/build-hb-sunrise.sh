@@ -17,10 +17,10 @@ mkdir -p "$out"
 # tag and the release can never disagree. The commit must be exactly on a tag:
 # a build from somewhere in history has no release to agree with, so it
 # reports "dev", which is what a plain "go build" reports too.
-version="$(git describe --tags --exact-match 2>/dev/null || true)"
+version="$(git describe --tags --match "sunrise/v*" --exact-match 2>/dev/null || true)"
 
-# Tags are written v0.1.0; the program prints the number alone.
-version="${version#v}"
+# Tags are written sunrise/v0.1.0; the program prints the number alone.
+version="${version#sunrise/v}"
 
 if [ -z "$version" ]; then
     # A release must never ship binaries labelled "dev", so the workflow that
