@@ -15,3 +15,5 @@ Honey Ledger opens supported Microsoft Money `.mny` files and `.mbf` backups dir
 ```
 
 [Documentation](docs/) | [Security and privacy](SECURITY.md) | [GPL-3.0-or-later](LICENSE)
+
+Copyright (C) Honey Badger Universe LLC. See [NOTICE](NOTICE) for attribution.
