@@ -6,9 +6,7 @@ env:
   GO_VERSION: "1.27.x"
 
 on:
-  push:
-    branches-ignore:
-      - main
+  workflow_dispatch:
 
 jobs:
   setup:
