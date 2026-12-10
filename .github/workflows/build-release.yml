@@ -133,6 +133,7 @@ jobs:
     needs:
       - setup
     uses: ./.github/workflows/build-electron.yml
+    secrets: inherit
     with:
       release-build: "1"
       build-unix-time: ${{ needs.setup.outputs.build-unix-time }}
