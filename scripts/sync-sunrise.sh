@@ -55,8 +55,9 @@ for name in sorted(updated):
     dst.write_bytes(src.read_bytes().replace(
         b'"github.com/James-HoneyBadger/hb-sunrise/',
         b'"github.com/James-HoneyBadger/honey-ledger/'))
+    subprocess.run(["git", "add", "--", str(dst)], check=True)
 manifest.write_text(json.dumps(updated, indent=2, sort_keys=True) + "\n")
 PY
-git add apps/sunrise.upstream pkg/converters/msmoney scripts/money-engine-manifest.json
+git add -- apps/sunrise.upstream scripts/money-engine-manifest.json
 python3 scripts/check-money-engine.py --peer apps/sunrise
 git diff --cached --check
