@@ -59,7 +59,7 @@ jobs:
           done
           for workflow in ci.yml sunrise-ci.yml; do
             id=
-            for attempt in $(seq 1 30); do
+            for _ in $(seq 1 30); do
               id=$(gh run list --workflow "$workflow" --branch "$branch" --event workflow_dispatch --limit 10 --json databaseId,headSha | jq -r --arg sha "$candidate" '[.[] | select(.headSha == $sha)][0].databaseId // empty')
               [[ -n "$id" ]] && break
               sleep 10
