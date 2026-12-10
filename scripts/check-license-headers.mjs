@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe
+// SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe LLC
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 // Fails when a source file is missing the project's two-line SPDX header.
@@ -16,6 +16,7 @@ const SKIP_DIRS = new Set(['.git', 'node_modules', 'dist', 'build', 'release', '
 const COMMENT_STYLES = {
     '.go': ['// ', ''],
     '.ts': ['// ', ''],
+    '.tsx': ['// ', ''],
     '.js': ['// ', ''],
     '.mjs': ['// ', ''],
     '.cjs': ['// ', ''],
@@ -25,7 +26,7 @@ const COMMENT_STYLES = {
     '.vue': ['<!-- ', ' -->'],
 };
 
-const COPYRIGHT = 'SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe';
+const COPYRIGHT = 'SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe LLC';
 const IDENTIFIER = 'SPDX-License-Identifier: GPL-3.0-or-later';
 
 function* walk(dir) {
@@ -44,6 +45,11 @@ const failures = [];
 let checked = 0;
 
 for (const path of walk(root)) {
+    // Wails generates these bindings and ships its own runtime notice.
+    // They are not Honey Badger-authored source.
+    if (relative(root, path).split(/[\\/]/).join('/').startsWith('apps/sunrise/desktop/frontend/wailsjs/')) {
+        continue;
+    }
     const style = COMMENT_STYLES[extname(path)];
 
     if (style === undefined) {

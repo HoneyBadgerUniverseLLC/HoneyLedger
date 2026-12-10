@@ -1,4 +1,4 @@
-<!-- SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe -->
+<!-- SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe LLC -->
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 
 <template>
@@ -108,7 +108,7 @@
                             <v-divider/>
                             <br/>
                             <p>
-                                <span>Copyright © 2020–2026 Honey Badger Universe</span>
+                                <span>Copyright © 2020–2026 Honey Badger Universe LLC</span>
                             </p>
                             <p class="mt-4 mb-4">
                                 <span>Honey Ledger also contains additional third party software and illustration.</span><br/>

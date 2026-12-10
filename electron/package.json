@@ -5,8 +5,8 @@
   "homepage": "https://github.com/James-HoneyBadger/honey-ledger",
   "main": "main.js",
   "author": {
-    "name": "Honey Badger Universe",
-    "email": "James-HoneyBadger@users.noreply.github.com"
+    "name": "Honey Badger Universe LLC",
+    "email": "james@amiga-fan.net"
   },
   "license": "GPL-3.0-or-later",
   "scripts": {
@@ -93,6 +93,6 @@
     }
   },
   "overrides": {
-    "minimatch": "^11.0.9"
+    "minimatch": "^11.0.11"
   }
 }

@@ -1,10 +1,13 @@
-// SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe
+// SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe LLC
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import pluginVue from 'eslint-plugin-vue';
 import vueTsEslintConfig from '@vue/eslint-config-typescript';
 
 export default [
+    // SunRise is a separate React/Wails frontend with its own TypeScript
+    // build and test job. Do not apply HoneyLedger's Vue lint rules to it.
+    { ignores: ['apps/sunrise/**'] },
     ...pluginVue.configs['flat/essential'],
     ...vueTsEslintConfig(),
     {

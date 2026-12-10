@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe
+// SPDX-FileCopyrightText: 2020-2026 Honey Badger Universe LLC
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 // Verifies that product identity is consistent across the manifests, the
@@ -14,7 +14,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const EXPECTED_NAME = 'honey-ledger';
 const EXPECTED_PRODUCT_NAME = 'Honey Ledger';
 const EXPECTED_APP_ID_PREFIX = 'com.honeybadger.';
-const COPYRIGHT_HOLDER = 'Honey Badger Universe';
+const COPYRIGHT_HOLDER = 'Honey Badger Universe LLC';
 
 const read = path => readFileSync(join(root, path), 'utf8');
 const failures = [];

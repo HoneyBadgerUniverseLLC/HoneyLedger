@@ -72,7 +72,7 @@ problem.**
 1. **Preferred:** open a private advisory at
    <https://github.com/James-HoneyBadger/honey-ledger/security/advisories/new>.
    GitHub private vulnerability reporting is enabled for this repository.
-2. **Alternative:** email <james@honey-badger.org> with a description of the
+2. **Alternative:** email <james@amiga-fan.net> with a description of the
    issue and reproduction steps.
 
 Please include the affected version, platform, and — where possible — a minimal

@@ -1,3 +1,9 @@
+# Community conduct
+
+This project adopts the [Honey Badger Universe LLC Community Conduct Standard (HBCS) 1.0](https://github.com/James-HoneyBadger/James-HoneyBadger/blob/main/CODE_OF_CONDUCT.md). The portfolio standard applies to all participants and maintainers. Existing project-specific protections and reporting options below remain applicable; stronger protections take precedence. Where reporting procedures conflict, use the portfolio reporting route. No independent appeal panel or fixed response deadline is guaranteed.
+
+## Existing project-specific policy
+
 # Code of Conduct
 
 ## Our Commitment
@@ -62,7 +68,7 @@ It applies in all project spaces and extends to public spaces where an individua
 
 If you witness or experience behavior that violates this Code of Conduct, please report it by:
 
-1. **Direct Contact** - Email james@honey-badger.org with details of the incident
+1. **Direct Contact** - Email james@amiga-fan.net with details of the incident
 2. **GitHub Issues** - Create a private security advisory on GitHub
 3. **Anonymous Reports** - Use our anonymous reporting form (when available)
 
@@ -91,7 +97,7 @@ We will inform the reporter of the outcome where appropriate.
 ## Appeal Process
 
 If you believe enforcement action was inappropriate, you may appeal by:
-1. Submitting a written appeal to james@honey-badger.org
+1. Submitting a written appeal to james@amiga-fan.net
 2. Explaining why you believe the action was unjust
 3. Requesting reconsideration
 
